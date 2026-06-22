@@ -1,2 +1,1 @@
-# scripts-utils
-Colección de herramientas de automatización para flujos de trabajo de desarrollo.
+El script gitAuto_2_0.sh es una herramienta de automatización diseñada para estandarizar el ciclo de vida de proyectos de desarrollo mediante GitFlow. Su función principal es simplificar la gestión técnica al proporcionar un sistema centralizado para la administración de usuarios, la vinculación segura de repositorios, la creación automatizada de ramas de trabajo (features) y la ejecución de respaldos locales. El objetivo de este script es eliminar la carga operativa manual, garantizando una estructura de repositorio limpia, ordenada y coherente, optimizada tanto para el desarrollo ágil como para el cumplimiento de estándares exigentes como los de F-Droid.
